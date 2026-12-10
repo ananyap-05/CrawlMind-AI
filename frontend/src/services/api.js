@@ -2,7 +2,7 @@
  * CrawlMind AI - API Client
  */
 
-const API_BASE = '/api/v1';
+const API_BASE = 'https://crawlmind-ai-backend.onrender.com/api/v1';
 
 export async function fetchStats() {
   const res = await fetch(`${API_BASE}/stats`);

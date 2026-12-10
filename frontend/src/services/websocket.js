@@ -4,7 +4,7 @@
 
 export class TelemetrySocket {
   constructor(url, onMessage, onStatusChange) {
-    this.url = url || `${window.location.protocol === 'https:' ? 'wss:' : 'ws:'}//${window.location.host}/ws`;
+     this.url = url || 'wss://crawlmind-ai-backend.onrender.com/ws';
     this.onMessage = onMessage;
     this.onStatusChange = onStatusChange;
     this.ws = null;
